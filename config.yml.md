@@ -11,33 +11,33 @@ This will block players from placing blocks that may potentially interfere with 
     block-item-transfer-out: <true/false>
 This will block items from transferring in/out a locked container.
 
-    block-hopper-minecart: remove
+    block-hopper-minecart: <true/false/remove>
+This controls what happen when someone try to steal from a chest using a hopper minecart. Set to true will block item transferring, set to false will disable the protection, set to remove will remove the hopper minecart.
 
+    cache-time-seconds: <integer>
+Experimental feature. This feature will cache a block's lock state while dealing with hopper item transfers (manually interfere with the lock will reset the cache). It will dramatically increase your server's performance only if you have a lot of active hoppers. Recommended interval is 5~10 (unit is seconds).
 
-cache-time-seconds: 0
-private-signs:
-- '[Private]'
-- '[private]'
-additional-signs:
-- '[More Users]'
-- '[more users]'
-everyone-signs:
-- '[Everyone]'
-- '[everyone]'
-timer-signs:
-- '[Timer:@]'
-- '[timer:@]'
-lockables:
-- CHEST
-- TRAPPED_CHEST
-- FURNACE
-- HOPPER
-- BREWING_STAND
-- DIAMOND_BLOCK
-- WOODEN_DOOR
-- SPRUCE_DOOR
-- BIRCH_DOOR
-- JUNGLE_DOOR
-- ACACIA_DOOR
-- DARK_OAK_DOOR
-- IRON_DOOR_BLOCK
+    private-signs:
+    - '[Private]'
+    - '[private]'
+    additional-signs:
+    - '[More Users]'
+    - '[more users]'
+Those controls what sign format will become a lock sign or additional user sign. The first one in the list will become the default string that would be used in quick protect.
+
+    everyone-signs:
+    - '[Everyone]'
+    - '[everyone]'
+Controls what sign line could grant all user permission to use the block. REMOVE THIS WHOLE ENTRY IF YOU WANT TO DISABLE THIS FEATURE.
+
+    timer-signs:
+    - '[Timer:@]'
+    - '[timer:@]'
+If a door has a line stated above, where @ is an integer, the door will close automatically after @ seconds. REMOVE THIS WHOLE ENTRY IF YOU WANT TO DISABLE THIS FEATURE.
+
+    lockables:
+    - CHEST
+    - TRAPPED_CHEST
+    - FURNACE
+    - ...
+Controls which blocks are lockable. You should use internal block name or legacy block id.
