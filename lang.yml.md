@@ -1,0 +1,1 @@
+The whole lang.yml contains variables that are very self explanatory. Just remember if you set any string to blank (use two single quotes for better readability), you will disable that message. You may also use \n for new line.
