@@ -1,6 +1,9 @@
 This page describes config.yml in a very detailed way. For quick configuration, please refer to page [Quick Start](https://github.com/connection-lost/LockettePro/wiki/Quick-Start).
 
 
+    language-file-name: 'lang.yml'
+The language file that LockettePro will read from.
+
     enable-quick-protect: <true/false/sneak>
 This will change quick protect settings. A quick protect action is whenever a user right click a lockable block with a sign in his hand. Set to true to enable quick protect, set to sneak requires players to sneak in order to quick protect, set to false to disable.
 
