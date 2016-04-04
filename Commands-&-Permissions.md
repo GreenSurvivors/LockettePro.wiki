@@ -3,7 +3,7 @@ Main command is /lock. Aliases contains /lockit, /lockette and /lockettepro.
 Command & Permission List:
 
 Edit a sign:  
-/lock <line number> <player>
+/lock \<line number\> \<player\>
 
 Reload configuration:  
 /lock reload  
