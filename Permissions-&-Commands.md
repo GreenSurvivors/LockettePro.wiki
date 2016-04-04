@@ -1,6 +1,7 @@
 Main command is /lock. Aliases contains /lockit, /lockette and /lockettepro.
 
-Command & Permission List:  
+Command & Permission List:
+
     Edit a sign: /lock <line number> <player>
     Reload configuration: /lock reload, requires permission lockettepro.reload
     Admin break lock permission: lockettepro.admin.break
