@@ -1,4 +1,4 @@
-This page describes config.yml in a very detailed way. For quick configuration, please refer to page [Quick Start](https://github.com/connection-lost/LockettePro/wiki/Quick-Start).
+This page describes config.yml in a very detailed way. If your config.yml is missing entries, you may add them manually.   For quick configuration, please refer to page [Quick Start](https://github.com/connection-lost/LockettePro/wiki/Quick-Start).
 
 
     language-file-name: 'lang.yml'
