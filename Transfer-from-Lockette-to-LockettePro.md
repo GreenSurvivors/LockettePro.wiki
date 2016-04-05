@@ -15,4 +15,4 @@ If you turn on UUID support, UUID information will remain on the newly created s
 
 ## Transfer from LockettePro to Lockette  
 If you use the UUID support feature in LockettePro, you will have issues switching back. The UUID information will remain on the sign and will prevent Lockette from correctly recognizing players' name.  
-If you did not use UUID support, LockettePro's signs will still be compatible with Lockette's.
+If you did not use UUID support, LockettePro's signs will still be compatible with Lockette's. Thus, you can switch back.
