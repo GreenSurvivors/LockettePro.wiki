@@ -2,7 +2,7 @@
 
 Convert from Lockette to LockettePro checklist
 
-1. **Permissions - Much the same **  
+1. **Permissions - Much the same**  
 Players have permission to lock a chest and edit their chest sign by default. Admin permissions are available on the [command page](https://github.com/connection-lost/LockettePro/wiki/Commands-&-Permissions).
 
 2. **[Private], [More Users], [Everyone] sign headers - Same as Lockette default**  
