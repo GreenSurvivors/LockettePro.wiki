@@ -1,6 +1,6 @@
 Main command is /lock. Aliases contains /lockit, /lockette and /lockettepro.
 
-Command & Permission List:
+## Command & Permission List:
 
 Edit a sign:  
 /lock \<line number\> \<player\>
@@ -23,3 +23,11 @@ Permission: lockettepro.admin.edit
 
 Towny permission to protect chest in wilderness  
 Permission: lockettepro.towny.wilds
+
+## Special Permission
+
+Disallow players to lock chests:
+"Reverse Permission": -lockettepro.lock
+
+Disallow players to edit their lock signs
+"Reverse permission": -lockettepro.edit
