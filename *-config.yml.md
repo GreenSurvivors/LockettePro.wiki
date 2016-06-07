@@ -20,6 +20,9 @@ This controls what happen when someone try to steal from a chest using a hopper 
     cache-time-seconds: <integer>
 Experimental feature. This feature will cache a block's lock state while dealing with hopper item transfers (manually interfere with the lock will reset the cache). It will dramatically increase your server's performance only if you have a lot of active hoppers. Recommended interval is 5~10 (unit is seconds).
 
+    disable-explosion-protection: <true/false> 
+If true, this will disable explosion protection from TNT. Useful in factions raiding?
+
     private-signs:
     - '[Private]'
     - '[private]'
