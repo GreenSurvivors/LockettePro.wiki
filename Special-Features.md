@@ -9,6 +9,6 @@ If [Group] is used as a user line where Group is a permission group name, the ac
 
 ## "*" Feature and "-" Feature in Materials
 On the lockable section in config.yml, you may use "*" to make all blocks lockable, and use "-" before a material to exempt it. The following example is all blocks lockable except stone:    
-`lockables:    `
-`- "*"    `
-`- "-STONE"    `
+`lockables:`    
+`- "*"`    
+`- "-STONE"`    
