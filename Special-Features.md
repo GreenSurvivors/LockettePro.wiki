@@ -8,7 +8,7 @@ Player can write a line [Timer:x] where x is an integer. When used on doors, the
 `If [Group] is used as a user line where Group is a permission group name, the access will be granted for the corresponding permission group.`
 
 ## "*" Feature and "-" Feature in Materials
-On the lockable section in config.yml, you may use "*" to make all blocks lockable, and use "-" before a material to exempt it. The following example is all blocks lockable except stone:    
+On the lockable section in config.yml, you may use "\*" to make all blocks lockable, and use "-" before a material to exempt it. The following example is all blocks lockable except stone:    
 lockables:  
 \- "\*"  
 \- "-STONE"
