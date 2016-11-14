@@ -2,6 +2,7 @@ Quick start guide for LockettePro. This page will briefly guides you how to conf
 
 **1. Edit lang file**    
 Some people finds that the plugin is ranting too much while using is doing stuff. Go to the lang file and leave a message empty will prevent message from showing up. For instance:    
+
     you-can-quick-lock-it: ""    
 
 **2. Dealing with Hopper Stealing**  
