@@ -22,6 +22,7 @@ The second way is to prevent hoppers from taking items in or out of the chests, 
     block-hopper-minecart: remove  
 
 **3. For server with lower performance, enable cache**    
-A server with excessive amount of hopper will potentially impact the performance due to hopper lock checking. Cache system will potentially lower the lock check by creating a temporary cache (in game memory, inconsistent, will lose upon chunk unload or server restart) to record whether a block is locked. Recommended value is:    
+A server with excessive amount of hopper will potentially impact the performance due to hopper lock checking. Cache system will potentially lower the lock check by creating a temporary cache (in game memory, inconsistent, will lose upon chunk unload or server restart) to record whether a block is locked. Do not use if not necessary.    
+Recommended value is:    
 
     cache-time-seconds: 10    
