@@ -29,7 +29,7 @@ If a player does not have this permission, he can only make himself the owner in
 Permission: lockettepro.lockothers
 
 ## Special Permission    
-A permission plugin that supports "negative permission" is required. Most permission plugin has this :)
+A permission plugin that supports "reverse permission" is required. Most permission plugin has this :)
 
 **Disallow players to lock chests**    
 "Reverse Permission": -lockettepro.lock
