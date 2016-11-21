@@ -47,3 +47,10 @@ If a door has a line stated above, where @ is an integer, the door will close au
     - FURNACE
     - ...
 Controls which blocks are lockable. You should use internal block name or legacy block id.
+
+    protection-exempt:
+    - explosion
+    - growth
+    - piston
+    - redstone
+Listed events will not trigger a lock protection. For instance, if you put explosion into the list, the plugin will no longer protect locked blocks against explosion. Similar goes to growth (tree growth), piston (piston pushing/retracting), redstone (open door via redstone).
