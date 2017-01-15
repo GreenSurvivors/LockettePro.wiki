@@ -25,8 +25,12 @@ Permission: lockettepro.admin.edit
 Permission: lockettepro.towny.wilds    
 
 **Lock a block for other people**    
+Permission: lockettepro.lockothers    
 If a player does not have this permission, he can only make himself the owner in order to prevent accidently wrong name is entered on sign.    
-Permission: lockettepro.lockothers
+
+**No lock expire for specific player**    
+Permission: lockettepro.noexpire    
+The lock expire feature will not work for this player. Thus, his lock will not expire.    
 
 ## Special Permission    
 A permission plugin that supports "reverse permission" is required. Most permission plugin has this :)
