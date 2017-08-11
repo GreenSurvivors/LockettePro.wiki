@@ -53,4 +53,7 @@ Controls which blocks are lockable. You should use internal block name or legacy
     - growth
     - piston
     - redstone
+    - villager
+    - enderman
 Listed events will not trigger a lock protection. For instance, if you put explosion into the list, the plugin will no longer protect locked blocks against explosion. Similar goes to growth (tree growth), piston (piston pushing/retracting), redstone (open door via redstone).
+The list above are available exempts.
