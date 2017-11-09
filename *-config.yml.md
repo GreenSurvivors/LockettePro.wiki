@@ -5,7 +5,7 @@ This page describes config.yml in a very detailed way. If your config.yml is mis
 The language file that LockettePro will read from.
 
     enable-quick-protect: <true/false/sneak>
-This will change quick protect settings. A quick protect action is whenever a user right click a lockable block with a sign in his hand. Set to true to enable quick protect, set to sneak requires players to sneak in order to quick protect, set to false to disable.
+This will change quick protect settings. A quick protect action is whenever a user right click a lockable block with a sign in his hand. Set to true to enable quick protect (while sneak + place sign will not protect the chest), set to sneak requires players to sneak in order to quick protect, set to false to disable.
 
     block-interfere-placement: <true/false>
 This will block players from placing blocks that may potentially interfere with a locked block. For instance, it will block other players from placing hoppers next to a locked chest.
